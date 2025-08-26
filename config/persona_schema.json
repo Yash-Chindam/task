@@ -1,0 +1,19 @@
+{
+  "title": "DeepUserPersona",
+  "required": ["core_values", "life_goals", "lifestyle", "personality_insights", "current_challenges", "aspirations"],
+  "properties": {
+    "identity": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" }
+      }
+    },
+    "core_values": { "type": "array", "items": { "type": "string" } },
+    "life_goals": { "type": "array", "items": { "type": "string" } },
+    "lifestyle": { "type": "object", "properties": { "daily_routine": { "type": "string" } } },
+    "personality_insights": { "type": "object", "properties": { "humor_style": { "type": "string" } } },
+    "current_challenges": { "type": "array", "items": { "type": "string" } },
+    "aspirations": { "type": "array", "items": { "type": "string" } },
+    "ideal_day": { "type": "string" }
+  }
+}

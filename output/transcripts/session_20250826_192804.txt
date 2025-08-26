@@ -1,0 +1,11 @@
+User: Hi myself Sanjita and I am very creative person. I am not so athletic but I am aiming to be athletic and I am 22 years old and I still have a long way to go.
+AI: Nice to meet you, Sanjita. So, a creative soul with a dash of determination - I love it. What kind of creative pursuits get you excited, and what's driving your desire to become more athletic?
+User: I don't know just hitting the gym and gaining weight is more than enough of a reason for me to be athletic I guess.
+AI: So, bulking up and getting fit is the goal, huh? I'm curious, is there a specific reason you want to gain weight, or is it more about feeling confident and strong in your own skin?
+User: It's more about feeling confident in my own skin, nothing more. Chill.
+AI: Feeling confident is a great motivator, and I'm sure you'll get there. What do you think is the most significant hurdle holding you back from feeling that confidence right now, or is it just a matter of getting into a consistent gym routine?
+User: I just want to get into a consistent gym routine first and then we will see.
+AI: Consistency is key, isn't it? So, it sounds like you're looking to build some momentum with your gym routine and see where it takes you - what do you like to do to get pumped up and motivated before a workout?
+User: Can we end this session? Can we wrap it up?
+AI: It was great chatting with you, even if it was a bit of a workout (pun intended). Want to wrap up and get your personal insight report, or would you rather skip it and hit the showers?
+User: Please wrap it up in the session. Thank you.

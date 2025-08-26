@@ -1,0 +1,7 @@
+User: Hi, Myself Sanjita, I am 22 years old and I am working in tech currently as an AI engineer and I would like to hit the gym soon and I am a creative person.
+AI: Nice to meet you, Sanjita. So, a tech whiz by day and a creative force by... well, probably also by day, since you're looking to hit the gym soon - what kind of creative outlets do you enjoy in your free time?
+User: Nothing much, just art and craft and munching on food. I'm a big foodie.
+AI: A foodie, eh? I'm guessing your taste buds do the happy dance with every new recipe, just like your creative side does with art and craft. What's the most delicious thing you've devoured recently, or is there a favorite dish you love to whip up?
+User: I love having chicken that involves fried chicken, biryani or any sort of chicken curry and I like to cook chicken too.
+AI: Chicken lover, eh? It sounds like clucking good food is your love language. Do you find that cooking helps you unwind after a long day of engineering AI, or is it more of a passionate hobby?
+User: It's a passionate hobby. Anyway, can we wrap the conversation up? Thank you.

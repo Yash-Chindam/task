@@ -1,0 +1,11 @@
+User: So, Myself Sanjita and I am 22 years old and I am an AI engineer and I just want to know more about the onboarding process of your company and about the AI.
+AI: Nice to meet you, Sanjita! So, an AI engineer, huh? That's like being a brain surgeon for robots - pretty cool! What sparked your interest in AI, was it a particular project or a 'eureka' moment?
+User: Nothing, I just went with the flow and this is how, this is where I landed. But yeah, it's fun. I think AI is booming recently. Everyone's using AI.
+AI: So, you just 'flowed' into AI engineering and now you're riding the AI wave - I love it, Sanjita! It's great that you're enjoying the journey, and yes, AI is definitely booming. What do you think is the most exciting part about working with AI, is it the problem-solving or the possibility of creating something entirely new?
+User: I think it's the possibility of creating something entirely new that is cool about AI. Like no one expected chat to be a while back, no one expected this voice assistant a while back. Right? But now it's like...
+AI: Now it's like we're living in a sci-fi movie, and I'm loving the plot twist, Sanjita! The possibility of creating something entirely new is definitely a thrilling aspect of AI. What kind of innovative project or idea would you love to bring to life using AI, something that would make you go "wow, I built that"?
+User: I don't know maybe AI in fashion where AI could recommend dresses based on personalized users interests.
+AI: Who knew AI could be a fashionista, Sanjita? Recommending dresses based on personalized user interests is a fascinating idea - I can see it now, "Alexa, show me dresses that match my vibe!" What do you think about the intersection of technology and creativity, do you have a secret passion for fashion or is this just a curious interest?
+User: No, I think I do have a good taste in fashion and all so I just want to put it to use but can we end the session?
+AI: It looks like we've reached the end of our fabulous flow, Sanjita. Want to wrap up and get your personal insight report, a stylish summary of our chat?
+User: Yeah, sure. Thank you. Later.

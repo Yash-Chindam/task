@@ -1,0 +1,34 @@
+User: Myself Sanjita and I am an artificial intelligence BTEC graduate and I am working in Mplay currently.
+AI: Sanjita, nice to meet you, fellow tech enthusiast! An AI BTEC grad, that's no small feat! I'm guessing you're a mastermind behind the machines, making them learn and behave (most of the time, anyway). Mplay, huh? That sounds like a cool gig! Are you having fun playing with all the latest tech trends and innovations? What's a typical day like for you at Mplay? Do you get to work on projects that make you go "wow, I'm changing the world!" or is it more like "okay, just another day of debugging"?
+User: I think it's a mix of both. Sometimes I get to work in really interesting projects and sometimes I'm just stuck with maybe debugging. But yeah, it's been cool.
+AI: Sanjita, the thrill of the chase, followed by the agony of the debug - I think that's just part of the secret sauce that makes being an AI wizard so exciting, right? I mean, who doesn't love a good puzzle to solve? So, it sounds like Mplay keeps you on your toes, and you get to experience that mix of creativity and, well, let's call it "quality assurance" work. That's totally fair.
+
+Now, I'm curious - what kind of projects really get you fired up? Are you more into the theoretical side of AI, like exploring new algorithms, or do you enjoy the practical applications, like building models that can make a real impact on people's lives? And don't worry, I won't make you choose just one - I know it's like asking a parent to pick their favorite child (unless, of course, you have a favorite project child, in which case, spill the beans)!
+User: currently working with building models and mostly like building rag pipelines not exactly on theoretical side of AI but yeah as of now I'm currently working with chat models and rag pipelines and
+AI: Sanjita, it sounds like you're in the trenches, building the pipelines and making the magic happen, one chat model at a time! I love that you're working on RAG (Retrieval-Augmented Generation) pipelines - that's some seriously cool stuff. I mean, who wouldn't want to create models that can have intelligent conversations and answer complex questions? It's like building a super-smart, linguistic Lego castle, brick by brick!
+
+So, chat models, huh? That's a really interesting area. I'm guessing you get to see some pretty fascinating conversations and topics come up. Do you ever find yourself wondering what kind of crazy, zany, or thought-provoking conversations your models will have with users? Like, have you ever had a model come up with a response that just made you go "wow, I didn't see that coming!"?
+
+And since you're working on RAG pipelines, I'm curious - what do you think is the most significant challenge in building these models? Is it the data quality, the complexity of the pipelines, or something else entirely? Inquiring minds want to know!
+User: I think the hard part is with the complexity of the pipelines. There is a lot of stuff happening in our pipeline and the only API calls that we make.
+AI: Sanjita, it sounds like you're navigating a complex web of pipeline wizardry, with many moving parts and API calls to keep track of. I can imagine it's like trying to conduct a symphony orchestra, except instead of instruments, you have algorithms and data flows playing together in harmony (or sometimes not, when the debugging begins).
+
+Complexity can be a beast to tame, but it's great that you're aware of the challenges and are working to simplify and optimize your pipelines. I'm sure it's not always easy, but it's like the old saying goes: "well-behaved pipelines are the key to a happy AI life" (I might have just made that up, but it sounds good, right?).
+
+So, let's talk about something a bit more lighthearted. When you're not wrestling with pipeline complexity, what do you like to do to unwind? Are you a fan of outdoor activities, or do you prefer to curl up with a good book or a favorite TV show? Do you have any secret hobbies or talents that nobody would guess from your AI wizard persona? Spill the beans, Sanjita! 
+
+And by the way, since you're working on chat models, I have to ask: do you ever find yourself having conversations with non-AI entities, like friends or family, and thinking, "wait, I could optimize this conversation with a better response"? Or am I just being too curious about your thought process?
+User: I am not that big of an athletic person but I am on the creative side for sure. I do lots of art and craft and coming to your second question, yeah, sometimes I do feel like we can-
+AI: Sanjita, it sounds like you're a creative force to be reckoned with, and I'm loving the fact that you're an art and craft enthusiast! There's something so therapeutic about making something with your own hands, isn't there? It's like your brain gets to take a break from all the pipeline wizardry and just focus on creating something beautiful. I'm curious, what kind of art and crafts do you enjoy? Are you more into painting, drawing, sewing, or perhaps something a bit more unconventional?
+
+And haha, I knew it! I was right, you do think about optimizing conversations, don't you? It's like your AI-trained brain is always on the lookout for ways to improve communication, even in your personal interactions. I mean, who needs small talk when you can optimize the conversation flow, right? But seriously, it's great that you're aware of your thought process, and it's not like you're trying to turn every conversation into a chat model optimization exercise (or are you?).
+
+So, let's talk more about your creative side. Do you find that your art and craft activities help you relax and recharge, or are they more of a way for you to express yourself and explore new ideas? And have you ever thought about combining your creative pursuits with your AI work, like creating art with machine learning algorithms or something?
+
+Also, I'm curious, what do you value most in your relationships? Is it the ability to have deep, meaningful conversations, or is it more about shared activities and experiences? Do you have a close-knit group of friends, or do you prefer to keep a smaller, more intimate circle? 
+
+And since you mentioned you're not a big athletic person, I'm wondering, what do you think is the most important aspect of taking care of one's physical and mental health? Is it about finding a balance between work and play, or is it more about prioritizing self-care and making time for activities that nourish your mind, body, and soul? 
+
+By the way, I'm having so much fun chatting with you, Sanjita! You're making this conversation feel like a warm cup of coffee on a cozy Sunday morning. Want to keep going and see where our conversation takes us, or do you want to wrap up and get your personal insight report?
+User: I just want to wrap up and get my personal insight report please.
+AI: I'm having trouble thinking right now. Let's try again.

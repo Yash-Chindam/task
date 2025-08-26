@@ -1,0 +1,96 @@
+{
+  "title": "UserPersona",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "value": "Sanjita"
+    },
+    "age": {
+      "type": "integer",
+      "value": 22
+    },
+    "values": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "value": [
+        "creativity",
+        "relaxation",
+        " friendships",
+        "fun",
+        "work-life balance"
+      ]
+    },
+    "goals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "value": [
+        "maintain work-life balance",
+        "pursue fitness",
+        "enjoy art and friendships"
+      ]
+    },
+    "hobbies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "value": [
+        "drawing",
+        "painting",
+        "fitness"
+      ]
+    },
+    "lifestyle": {
+      "type": "string",
+      "value": "balanced"
+    },
+    "relationships": {
+      "type": "string",
+      "value": "valued friendships"
+    },
+    "struggles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "value": [
+        "starting new habits",
+        "juggling multiple interests",
+        "debugging"
+      ]
+    },
+    "dreams": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "value": [
+        "having fun",
+        "exploring creativity",
+        "staying active"
+      ]
+    },
+    "humor_style": {
+      "type": "string",
+      "value": "appreciates cheesy jokes"
+    },
+    "decision_making": {
+      "type": "string",
+      "value": "independent and enjoys trying new things"
+    },
+    "ideal_day": {
+      "type": "string",
+      "value": "a mix of work, art, fitness, and socializing with friends"
+    }
+  },
+  "required": [
+    "values",
+    "goals",
+    "hobbies"
+  ]
+}
